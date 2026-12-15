@@ -1,0 +1,358 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LearnSpace | Your Learning Journey</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f8f6f0;
+            color: #263b32;
+        }
+
+        /* Navigation Bar */
+
+        header {
+            background-color: #ffffff;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #e8e5dc;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #244c3b;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #344b40;
+            margin-left: 28px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #b28a55;
+        }
+
+        /* Hero Section */
+
+        .hero {
+            min-height: 480px;
+            padding: 90px 10%;
+            display: flex;
+            align-items: center;
+            background-color: #e9eee6;
+        }
+
+        .hero-content {
+            max-width: 650px;
+        }
+
+        .tag {
+            color: #a27b45;
+            letter-spacing: 3px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .hero h1 {
+            font-size: 54px;
+            line-height: 1.2;
+            margin: 22px 0;
+            color: #244c3b;
+        }
+
+        .hero p {
+            font-size: 17px;
+            line-height: 1.8;
+            color: #65736a;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #244c3b;
+            color: white;
+            text-decoration: none;
+            padding: 14px 30px;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background-color: #a27b45;
+        }
+
+        /* Learning Section */
+
+        .learning {
+            padding: 75px 8%;
+            text-align: center;
+        }
+
+        .learning h2,
+        .about h2 {
+            font-size: 34px;
+            color: #244c3b;
+            margin-bottom: 15px;
+        }
+
+        .subtitle {
+            color: #78847b;
+            margin-bottom: 45px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: white;
+            width: 280px;
+            padding: 35px 25px;
+            border: 1px solid #e8e5dc;
+            border-radius: 10px;
+            text-align: left;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+        }
+
+        .card h3 {
+            color: #244c3b;
+            margin: 18px 0 12px;
+        }
+
+        .card p {
+            color: #78847b;
+            line-height: 1.7;
+            font-size: 14px;
+        }
+
+        .number {
+            font-size: 30px;
+            color: #b28a55;
+        }
+
+        /* About Section */
+
+        .about {
+            background-color: #ffffff;
+            padding: 70px 12%;
+            text-align: center;
+        }
+
+        .about p {
+            max-width: 750px;
+            margin: 20px auto;
+            line-height: 1.9;
+            color: #69776e;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: #203b30;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        footer p {
+            font-size: 14px;
+            color: #d5dfd7;
+        }
+
+        /* Mobile Responsive */
+
+        @media (max-width: 700px) {
+
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 8px;
+                font-size: 13px;
+            }
+
+            .hero {
+                padding: 65px 8%;
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+
+            .cards {
+                flex-direction: column;
+                align-items: center;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <header>
+
+        <div class="logo">
+            LearnSpace.
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#learning">Learning</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Hero Section -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="tag">WELCOME TO LEARNSPACE</span>
+
+            <h1>
+                Learn Today.<br>
+                Grow Tomorrow.
+            </h1>
+
+            <p>
+                Discover new skills, explore your interests
+                and build a better future through learning.
+                Every small step brings you closer to success.
+            </p>
+
+            <a href="#learning" class="btn">
+                Explore Learning
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Learning Section -->
+
+    <section class="learning" id="learning">
+
+        <h2>Explore Your Learning</h2>
+
+        <p class="subtitle">
+            Build your knowledge with essential digital skills.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <div class="number">01</div>
+
+                <h3>HTML & CSS</h3>
+
+                <p>
+                    Learn how to create beautiful websites
+                    using HTML structure and CSS styling.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="number">02</div>
+
+                <h3>Web Development</h3>
+
+                <p>
+                    Discover the basics of website development
+                    and understand how websites work.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="number">03</div>
+
+                <h3>Creative Skills</h3>
+
+                <p>
+                    Explore creativity, improve your skills
+                    and discover new opportunities.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+
+    <section class="about" id="about">
+
+        <h2>About LearnSpace</h2>
+
+        <p>
+            LearnSpace is a simple learning platform designed
+            to encourage students to explore technology,
+            develop useful skills and continue their
+            educational journey with confidence.
+        </p>
+
+        <a href="#home" class="btn">Back to Home</a>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer id="contact">
+
+        <p>
+            © 2026 LearnSpace. All Rights Reserved.
+        </p>
+
+        <p>
+            Designed with creativity and passion.
+        </p>
+
+    </footer>
+
+</body>
+</html>
