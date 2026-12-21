@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Weekly Timetable</title>
+
+    <style>
+        body {
+            background-color: #f0f4f8;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        h1 {
+            color: #243b55;
+            margin-top: 30px;
+        }
+
+        p {
+            color: #555;
+            font-size: 16px;
+        }
+
+        table {
+            width: 85%;
+            margin: 30px auto;
+            border: 2px solid #243b55;
+            border-spacing: 4px;
+            background-color: white;
+        }
+
+        th {
+            background-color: #243b55;
+            color: white;
+            padding: 15px;
+        }
+
+        td {
+            border: 1px solid #b7c9d6;
+            padding: 14px;
+            background-color: #eaf1f7;
+        }
+
+        .day {
+            background-color: #d4e4f1;
+            font-weight: bold;
+        }
+
+        .break {
+            background-color: #fce5b5;
+            font-weight: bold;
+        }
+
+        .lab {
+            background-color: #d5eadf;
+        }
+
+        .footer {
+            color: #555;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Weekly Timetable</h1>
+
+    <p>Department of Software Engineering</p>
+
+    <table>
+
+        <tr>
+            <th colspan="6">Weekly Class Schedule</th>
+        </tr>
+
+        <tr>
+            <th>Day</th>
+            <th>9:00 - 10:00</th>
+            <th>10:00 - 11:00</th>
+            <th>11:00 - 12:00</th>
+            <th>12:00 - 1:00</th>
+            <th>1:00 - 2:00</th>
+        </tr>
+
+        <tr>
+            <td class="day">Monday</td>
+            <td>HTML</td>
+            <td>CSS</td>
+            <td>JavaScript</td>
+            <td class="break" rowspan="5">Lunch Break</td>
+            <td>Database</td>
+        </tr>
+
+        <tr>
+            <td class="day">Tuesday</td>
+            <td>Software Engineering</td>
+            <td>HTML</td>
+            <td class="lab">HTML Lab</td>
+            <td>Programming</td>
+        </tr>
+
+        <tr>
+            <td class="day">Wednesday</td>
+            <td>Database</td>
+            <td>CSS</td>
+            <td>JavaScript</td>
+            <td>Software Engineering</td>
+        </tr>
+
+        <tr>
+            <td class="day">Thursday</td>
+            <td>Programming</td>
+            <td>Database</td>
+            <td class="lab">Computer Lab</td>
+            <td>HTML</td>
+        </tr>
+
+        <tr>
+            <td class="day">Friday</td>
+            <td>CSS</td>
+            <td>JavaScript</td>
+            <td>Software Engineering</td>
+            <td>Programming</td>
+        </tr>
+
+        <tr>
+            <td class="day">Saturday</td>
+            <td colspan="5" class="lab">
+                Weekly Revision and Practice
+            </td>
+        </tr>
+
+    </table>
+
+    <p class="footer">
+        Learn Today, Build Tomorrow!
+    </p>
+
+</body>
+</html>
